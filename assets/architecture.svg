@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="880" viewBox="0 0 1720 880" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1720" height="880" fill="#ffffff"/>
+<defs>
+<marker id="arr" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto">
+<path d="M0,0 L9,4 L0,8 Z" fill="#9aa3b2"/>
+</marker>
+<marker id="arrG" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto">
+<path d="M0,0 L9,4 L0,8 Z" fill="#1f9d6b"/>
+</marker>
+<marker id="arrA" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto">
+<path d="M0,0 L9,4 L0,8 Z" fill="#d98300"/>
+</marker>
+</defs>
+<text x="60" y="58" font-size="30" fill="#1f2430" font-weight="bold" text-anchor="start">Kafeo Support — brouillons de réponse contrôlés par RAG</text>
+<text x="60" y="90" font-size="18" fill="#5b6472" font-weight="normal" text-anchor="start">Mail client &#8594; recherche documentaire &#8594; garde-fous &#8594; brouillon validé par un humain ou escalade</text>
+<rect x="48" y="440" width="215" height="130" rx="14" fill="#dbe6ff" stroke="#2f6fed" stroke-width="2"/>
+<text x="155" y="485" font-size="22" fill="#2f6fed" font-weight="bold" text-anchor="middle">Client</text>
+<text x="155" y="515" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">Mail : réclamation,</text>
+<text x="155" y="537" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">question, litige…</text>
+<rect x="320" y="430" width="230" height="150" rx="14" fill="#ffe0ec" stroke="#e5447a" stroke-width="2"/>
+<text x="435" y="470" font-size="20" fill="#e5447a" font-weight="bold" text-anchor="middle">n8n — Réception</text>
+<text x="435" y="500" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">Déclencheur IMAP</text>
+<text x="435" y="523" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">(mails non lus)</text>
+<text x="435" y="552" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">Filtre objet « KAFEO »</text>
+<line x1="263" y1="505" x2="314" y2="505" stroke="#9aa3b2" stroke-width="2.4" marker-end="url(#arr)"/>
+<rect x="608" y="150" width="560" height="626" rx="20" fill="#fbfcfe" stroke="#3b4556" stroke-width="2.4"/>
+<text x="636" y="194" font-size="24" fill="#3b4556" font-weight="bold" text-anchor="start">Service Kafeo</text>
+<text x="636" y="222" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">FastAPI · POST /draft  (172.18.0.1:8095)</text>
+<line x1="550" y1="505" x2="602" y2="505" stroke="#9aa3b2" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="579.0" y="492" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">POST /draft</text>
+<rect x="636" y="250" width="504" height="84" rx="12" fill="#d6f3e6" stroke="#1f9d6b" stroke-width="2"/>
+<circle cx="664" cy="292.0" r="16" fill="#1f9d6b"/>
+<text x="664" y="298.0" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+<text x="696" y="284" font-size="18" fill="#1f2430" font-weight="bold" text-anchor="start">Garde litige (déterministe)</text>
+<text x="696" y="309" font-size="14.5" fill="#5b6472" font-weight="normal" text-anchor="start">litige · médiateur · avocat · mise en demeure &#8594; transmettre</text>
+<rect x="636" y="348" width="504" height="84" rx="12" fill="#eae4ff" stroke="#7a5af5" stroke-width="2"/>
+<circle cx="664" cy="390.0" r="16" fill="#7a5af5"/>
+<text x="664" y="396.0" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+<text x="696" y="382" font-size="18" fill="#1f2430" font-weight="bold" text-anchor="start">Recherche — Qdrant</text>
+<text x="696" y="407" font-size="14.5" fill="#5b6472" font-weight="normal" text-anchor="start">embeddings multilingues + reranker cross-encoder</text>
+<rect x="636" y="446" width="504" height="84" rx="12" fill="#ffecd4" stroke="#e8821e" stroke-width="2"/>
+<circle cx="664" cy="488.0" r="16" fill="#e8821e"/>
+<text x="664" y="494.0" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text>
+<text x="696" y="480" font-size="18" fill="#1f2430" font-weight="bold" text-anchor="start">Rédaction — LiteLLM &#8594; Groq</text>
+<text x="696" y="505" font-size="14.5" fill="#5b6472" font-weight="normal" text-anchor="start">génération à température 0, passages fournis uniquement</text>
+<rect x="636" y="544" width="504" height="100" rx="12" fill="#d6f3e6" stroke="#1f9d6b" stroke-width="2"/>
+<circle cx="664" cy="594.0" r="16" fill="#1f9d6b"/>
+<text x="664" y="600.0" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text>
+<text x="696" y="578" font-size="18" fill="#1f2430" font-weight="bold" text-anchor="start">Garde-fous de sortie</text>
+<text x="696" y="603" font-size="14.5" fill="#5b6472" font-weight="normal" text-anchor="start">sources obligatoires · zéro chiffre inventé · anti-injection</text>
+<rect x="636" y="658" width="504" height="74" rx="12" fill="#e8ecf3" stroke="#3b4556" stroke-width="2"/>
+<circle cx="664" cy="695.0" r="16" fill="#3b4556"/>
+<text x="664" y="701.0" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text>
+<text x="696" y="692" font-size="18" fill="#1f2430" font-weight="bold" text-anchor="start">Statut</text>
+<text x="696" y="717" font-size="14.5" fill="#5b6472" font-weight="normal" text-anchor="start">repondu · partiel · transmettre</text>
+<rect x="1238" y="300" width="300" height="150" rx="14" fill="#d6f3e6" stroke="#1f9d6b" stroke-width="2"/>
+<text x="1388" y="338" font-size="20" fill="#1f9d6b" font-weight="bold" text-anchor="middle">Validation humaine</text>
+<text x="1388" y="366" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">n8n envoie le brouillon</text>
+<text x="1388" y="388" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">par mail — « Approve »</text>
+<text x="1388" y="420" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="middle">&#8594; réponse envoyée au client</text>
+<rect x="1238" y="620" width="300" height="150" rx="14" fill="#fdecc8" stroke="#d98300" stroke-width="2"/>
+<text x="1388" y="658" font-size="20" fill="#d98300" font-weight="bold" text-anchor="middle">Escalade</text>
+<text x="1388" y="686" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">n8n alerte un agent :</text>
+<text x="1388" y="708" font-size="15" fill="#1f2430" font-weight="normal" text-anchor="middle">« à traiter manuellement »</text>
+<text x="1388" y="740" font-size="14" fill="#5b6472" font-weight="normal" text-anchor="middle">motif + mail + brouillon rejeté</text>
+<line x1="1174" y1="375" x2="1232" y2="375" stroke="#1f9d6b" stroke-width="2.4" marker-end="url(#arrG)"/>
+<text x="1206.0" y="362" font-size="13.5" fill="#1f9d6b" font-weight="bold" text-anchor="middle">repondu / partiel</text>
+<line x1="1174" y1="695" x2="1232" y2="695" stroke="#d98300" stroke-width="2.4" marker-end="url(#arrA)"/>
+<text x="1206.0" y="682" font-size="13.5" fill="#d98300" font-weight="bold" text-anchor="middle">transmettre</text>
+<text x="60" y="838" font-size="16" fill="#1f2430" font-weight="bold" text-anchor="start">Stack :</text>
+<circle cx="140" cy="832" r="6" fill="#3b4556"/>
+<text x="154" y="838" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">FastAPI</text>
+<circle cx="240.2" cy="832" r="6" fill="#7a5af5"/>
+<text x="254.2" y="838" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">Qdrant</text>
+<circle cx="331.8" cy="832" r="6" fill="#7a5af5"/>
+<text x="345.8" y="838" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">fastembed (embed + rerank)</text>
+<circle cx="595.4" cy="832" r="6" fill="#e8821e"/>
+<text x="609.4" y="838" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">LiteLLM &#8594; Groq</text>
+<circle cx="807.4" cy="832" r="6" fill="#e5447a"/>
+<text x="821.4" y="838" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">n8n</text>
+<circle cx="873.2" cy="832" r="6" fill="#3b4556"/>
+<text x="887.2" y="838" font-size="15" fill="#5b6472" font-weight="normal" text-anchor="start">systemd (service permanent)</text>
+</svg>

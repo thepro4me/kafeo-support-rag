@@ -4,6 +4,10 @@ Service qui transforme un mail de client en **brouillon de réponse sourcé**, q
 
 Démo : boutique fictive « Kafeo » (machines à café). Tout le contenu est fictif.
 
+## Architecture
+
+![Architecture Kafeo](assets/architecture.svg)
+
 ## Principe
 
 Mail client → recherche dans la base documentaire → le modèle rédige **uniquement** à partir des passages trouvés → contrôles automatiques → brouillon ou escalade vers un humain.
