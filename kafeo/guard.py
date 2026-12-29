@@ -20,8 +20,9 @@ def unsupported_numbers(draft, passages, mail):
 
 
 ESCALADE = re.compile(
-    r"\b(litige|m[ée]diat(?:eur|rice|ion)|avocat|mise en demeure|"
-    r"tribunal|proc[èe]s|poursuite|judiciaire|plainte|contentieux)\b",
+    r"\b(litiges?|m[ée]diat(?:eur|rice|ion)s?|avocats?|mise en demeure|"
+    r"tribunal|tribunaux|proc[èe]s|poursuites?|judiciaires?|plaintes?|"
+    r"contentieux|recours|prud'?hommes?)\b",
     re.IGNORECASE,
 )
 
