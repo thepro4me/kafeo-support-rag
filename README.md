@@ -8,6 +8,8 @@ Démo : boutique fictive « Kafeo » (machines à café). Tout le contenu est fi
 
 ![Architecture Kafeo](assets/architecture.svg)
 
+> 🎥 **Démo (2 min)** : https://youtu.be/-PFW0lk2DwE
+
 ## Principe
 
 Mail client → recherche dans la base documentaire → le modèle rédige **uniquement** à partir des passages trouvés → contrôles automatiques → brouillon ou escalade vers un humain.
